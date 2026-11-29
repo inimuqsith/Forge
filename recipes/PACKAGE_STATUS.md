@@ -132,7 +132,7 @@
 | **`usbutils`** | `020` | 🟡 Belum Diuji | `glibc`, `hwdata` | `make`, `gcc`, `pkgconf` | USB device listing and inspection utilities (lsusb) |
 | **`util-linux`** | `2.42.4` | 🟡 Belum Diuji | `glibc`, `ncurses`, `zlib`, `libcap`, `libseccomp` | `make`, `gcc`, `pkgconf` | Miscellaneous system utilities for Linux |
 | **`wget`** | `1.25.0` | 🟡 Belum Diuji | `glibc`, `openssl`, `pcre2`, `zlib` | `make`, `gcc`, `pkgconf` | Network utility to retrieve files from the Web using HTTP, HTTPS and FTP |
-| **`which`** | `2.25` | 🟡 Belum Diuji | `glibc` | `make`, `gcc` | Displays where a particular program is found in the path |
+| **`which`** | `2.26` | 🟡 Belum Diuji | `glibc` | `make`, `gcc` | Displays where a particular program is found in the path |
 | **`wireless-regdb`** | `2026.09.03` | 🟡 Belum Diuji | - | - | Wireless regulatory database for Linux kernel and CRDA |
 | **`wpa_supplicant`** | `2.12` | 🟡 Belum Diuji | `glibc`, `openssl`, `readline` | `make`, `gcc`, `pkgconf` | WPA/WPA2/WPA3 and IEEE 802.1X wireless client daemon |
 | **`xfsprogs`** | `7.3.0` | 🟡 Belum Diuji | `glibc`, `libedit`, `libinih`, `liburcu`, `util-linux` | `gcc`, `git`, `icu` | XFS filesystem utilities |

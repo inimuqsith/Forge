@@ -1,6 +1,6 @@
 [package]
 name = "which"
-version = "2.25"
+version = "2.26"
 release = 1
 slot = "0"
 description = "Displays where a particular program is found in the path"
