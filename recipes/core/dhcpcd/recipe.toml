@@ -1,6 +1,6 @@
 [package]
 name = "dhcpcd"
-version = "10.5.2"
+version = "10.5.3"
 release = 1
 slot = "0"
 description = "RFC2131 and RFC3315 compliant DHCP/DHCPv6 and IPv4LL dual-stack client"
@@ -15,7 +15,9 @@ build = ["make", "gcc", "pkgconf"]
 urls = [
     "https://github.com/NetworkConfiguration/dhcpcd/releases/download/v10.5.2/dhcpcd-10.5.2.tar.xz"
 ]
-sha256 = ["3e476657fdb6eeb38b277da3a48d0ac0113ecce5858ebdcddff2b629faed52b4"]
+sha256 = [
+    "d6ed68a8ab4abe8759c5ec35545d2b3e4abbb9bf3c184d2c7a88eb4cac887fe1"
+]
 
 [build]
 type = "autotools"
