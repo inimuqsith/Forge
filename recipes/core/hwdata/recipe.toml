@@ -1,6 +1,6 @@
 [package]
 name = "hwdata"
-version = "0.413"
+version = "0.414"
 release = 1
 slot = "0"
 description = "Hardware identification databases (pci.ids, usb.ids, oui.txt)"
