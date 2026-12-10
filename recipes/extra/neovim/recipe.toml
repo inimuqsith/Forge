@@ -1,6 +1,6 @@
 [package]
 name = "neovim"
-version = "0.12.6"
+version = "0.13.0"
 release = 1
 slot = "0"
 description = "Vim-fork focused on extensibility and usability"
@@ -16,7 +16,7 @@ urls = [
     "https://github.com/neovim/neovim/archive/refs/tags/v0.12.5.tar.gz"
 ]
 sha256 = [
-    "8629fdc5eb951daf89a76f68cad12f2f1e03fab0d539150ba3fe6d177d254b7f"
+    "a810c95332317bd0017e1ca07e376a8472c79075cbed00fa3737d190a8a0a45a"
 ]
 
 [build]
