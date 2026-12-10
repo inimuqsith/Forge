@@ -1,6 +1,6 @@
 [package]
 name = "procps-ng"
-version = "4.0.7"
+version = "4.0.8"
 release = 1
 slot = "0"
 description = "Utilities for monitoring your system and its processes (ps, top, free)"
@@ -15,7 +15,9 @@ build = ["make", "gcc", "pkgconf"]
 urls = [
     "https://gitlab.com/procps-ng/procps/-/archive/v4.0.7/procps-v4.0.7.tar.gz"
 ]
-sha256 = ["468dfe0f29a77498286b459fcc33e24fcc2031c11a890244ba9cf1481a4f5df7"]
+sha256 = [
+    "b6deed79d141033e745409e4dca20bb520952272e0bd758d8315e9245f7443e4"
+]
 
 [build]
 type = "autotools"
