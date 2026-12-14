@@ -1,6 +1,6 @@
 [package]
 name = "fzf"
-version = "0.75.0"
+version = "0.76.0"
 release = 1
 slot = "0"
 description = "Command-line fuzzy finder"
