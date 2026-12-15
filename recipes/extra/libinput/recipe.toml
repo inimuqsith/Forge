@@ -1,6 +1,6 @@
 [package]
 name = "libinput"
-version = "1.32.0"
+version = "1.33.0"
 release = 1
 slot = "0"
 description = "Input device management and event handling library"
@@ -16,7 +16,7 @@ urls = [
   "https://gitlab.freedesktop.org/libinput/libinput/-/archive/1.32.0/libinput-1.32.0.tar.gz"
 ]
 sha256 = [
-  "913434a44fd1f8ea9cdd982a2ac3e9bf4f925a12399956b087a59d258c14ca8b"
+    "840de4bcad85d2b263ff54319cbcc7bd87447c1d0235ad48259e92a52aa1a7b5"
 ]
 
 [build]
