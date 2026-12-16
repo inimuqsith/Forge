@@ -1,6 +1,6 @@
 [package]
 name = "libpciaccess"
-version = "0.19"
+version = "0.19.1"
 release = 1
 slot = "0"
 description = "Generic PCI access library"
@@ -16,7 +16,7 @@ urls = [
     "https://www.x.org/releases/individual/lib/libpciaccess-0.19.tar.xz"
 ]
 sha256 = [
-    "3c55aa86c82e54a4e3109786f0463530d53b36b6d1cfd14616454f985dd2aa43"
+    "4fe577ca49bc019a6a7d2250ce17c1b9be50d8e3035959dd51f8c2cf900ebe49"
 ]
 
 [build]
