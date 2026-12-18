@@ -1,6 +1,6 @@
 [package]
 name = "cronie"
-version = "1.7.2"
+version = "1.8.0"
 release = 1
 slot = "0"
 description = "Standard cron daemon and crontab scheduler"
@@ -15,7 +15,9 @@ build = ["make", "gcc"]
 urls = [
     "https://github.com/cronie-crond/cronie/releases/download/cronie-1.7.2/cronie-1.7.2.tar.gz"
 ]
-sha256 = ["f1da374a15ba7605cf378347f96bc8b678d3d7c0765269c8242cfe5b0789c571"]
+sha256 = [
+    "5092c8604390df268965495198a809e7c76577156d747355cfe3ee2c6535d70b"
+]
 
 [build]
 type = "autotools"
