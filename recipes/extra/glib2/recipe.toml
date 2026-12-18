@@ -1,6 +1,6 @@
 [package]
 name = "glib2"
-version = "2.91.0"
+version = "2.91.1"
 release = 1
 slot = "0"
 description = "Core low-level data structure and utility library from GNOME"
