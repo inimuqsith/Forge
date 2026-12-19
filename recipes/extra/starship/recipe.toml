@@ -1,6 +1,6 @@
 [package]
 name = "starship"
-version = "1.28.0"
+version = "1.28.1"
 release = 1
 slot = "0"
 description = "The cross-shell prompt for astronauts"
