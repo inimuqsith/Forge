@@ -1,6 +1,6 @@
 [package]
 name = "zsh"
-version = "5.9.2"
+version = "5.9.3"
 release = 1
 slot = "0"
 description = "Advanced programmable command interpreter"
@@ -15,7 +15,9 @@ build = ["make", "gcc", "pkgconf"]
 urls = [
     "https://www.zsh.org/pub/zsh-5.9.2.tar.xz"
 ]
-sha256 = ["36fa734374b44783582cec09bcd67822e2f992c779ec1624ab5596df078d2f81"]
+sha256 = [
+    "460a07591097aab196da8befad6941e9495bd8412d1470e2fc3fac6b74d40c26"
+]
 
 [build]
 type = "autotools"
