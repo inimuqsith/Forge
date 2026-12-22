@@ -1,6 +1,6 @@
 [package]
 name = "libarchive"
-version = "3.8.11"
+version = "3.8.12"
 release = 1
 slot = "0"
 description = "Multi-format archive and compression library (bsdtar, bsdcpio)"
