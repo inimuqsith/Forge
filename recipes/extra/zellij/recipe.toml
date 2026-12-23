@@ -1,6 +1,6 @@
 [package]
 name = "zellij"
-version = "0.46.1"
+version = "0.46.2"
 release = 1
 slot = "0"
 description = "A terminal multiplexer"
