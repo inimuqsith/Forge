@@ -1,6 +1,6 @@
 [package]
 name = "coreutils"
-version = "9.12"
+version = "9.13"
 release = 1
 slot = "0"
 description = "The basic file, shell and text manipulation utilities of the GNU operating system"
@@ -16,7 +16,7 @@ urls = [
     "https://ftp.gnu.org/gnu/coreutils/coreutils-9.12.tar.xz"
 ]
 sha256 = [
-    "a480198559733e9b3da999e90543ac6f888a2caa544d8d664c5a1f17e528e210"
+    "10eecd69e248a3c78c8103acbedb28eaa40e8d411f0f2bc779ba1c016daa78f9"
 ]
 
 [build]

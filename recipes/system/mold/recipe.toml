@@ -1,6 +1,6 @@
 [package]
 name = "mold"
-version = "3.0.0"
+version = "3.1.0"
 release = 1
 slot = "0"
 description = "High-performance modern linker (Latest 2.42.1)"
@@ -16,7 +16,7 @@ urls = [
     "https://github.com/rui314/mold/archive/refs/tags/v2.42.1.tar.gz"
 ]
 sha256 = [
-    "1dee837e227b0c3f2661def602ef8ddc0b889ae5b1d28c1ddec5f29e08e5ceb5"
+    "0580221bfdad7148ceeafd0ad3c1c7b3ca9e66b45950405230cc3f81a205c816"
 ]
 
 [build]
