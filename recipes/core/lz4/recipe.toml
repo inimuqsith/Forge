@@ -1,6 +1,6 @@
 [package]
 name = "lz4"
-version = "1.11.1"
+version = "1.12.0"
 release = 1
 slot = "0"
 description = "Extremely fast compression algorithm"
