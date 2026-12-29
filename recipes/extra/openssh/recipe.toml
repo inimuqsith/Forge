@@ -1,6 +1,6 @@
 [package]
 name = "openssh"
-version = "10.7p1"
+version = "10.7p2"
 release = 1
 slot = "0"
 description = "Premier connectivity tool for remote login with the SSH protocol"
