@@ -1,6 +1,6 @@
 [package]
 name = "mkinitcpio"
-version = "42.2"
+version = "43"
 release = 1
 slot = "0"
 description = "Modular and fast initramfs creation utility for Linux"
