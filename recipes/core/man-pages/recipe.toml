@@ -1,6 +1,6 @@
 [package]
 name = "man-pages"
-version = "6.21"
+version = "6.21.1"
 release = 1
 slot = "0"
 description = "Linux system documentation manual pages"
