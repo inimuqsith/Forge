@@ -1,6 +1,6 @@
 [package]
 name = "flex"
-version = "2.7.29"
+version = "2.7.31"
 release = 1
 slot = "0"
 description = "Fast lexical analyzer generator"

@@ -1,6 +1,6 @@
 [package]
 name = "openrc"
-version = "0.64.4"
+version = "0.64.5"
 release = 1
 slot = "0"
 description = "Service and init manager for Kura Linux"
